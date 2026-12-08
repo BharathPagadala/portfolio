@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Fallback SEO & Open Graph tags (also synced at runtime from data.js) -->
+    <title>Bharath Pagadala — Backend Engineer (Java &amp; Node.js)</title>
+    <meta
+      name="description"
+      content="Backend engineer with 6 years of experience building high-throughput microservices, telecom billing and subscription platforms, and reliable REST APIs."
+    />
+    <meta name="author" content="Bharath Pagadala" />
+    <meta name="theme-color" content="#FAFAFA" />
+    <link rel="canonical" href="https://bharathpagadala.is-a.dev/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bharath Pagadala" />
+    <meta
+      property="og:title"
+      content="Bharath Pagadala — Backend Engineer (Java &amp; Node.js)"
+    />
+    <meta
+      property="og:description"
+      content="Backend engineer with 6 years of experience building high-throughput microservices, telecom billing and subscription platforms, and reliable REST APIs."
+    />
+    <meta property="og:url" content="https://bharathpagadala.is-a.dev/" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Bharath Pagadala — Backend Engineer (Java &amp; Node.js)"
+    />
+    <meta
+      name="twitter:description"
+      content="Backend engineer with 6 years of experience building high-throughput microservices, telecom billing and subscription platforms, and reliable REST APIs."
+    />
+
+    <!-- Inline SVG Favicon (BP) -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAFAFA' font-family='ui-monospace,SFMono-Regular,Menlo,monospace' font-size='26' font-weight='600' letter-spacing='-1'%3EBP%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Typography: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash before first paint -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("bp-portfolio-theme");
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var theme =
+            saved === "dark" || saved === "light"
+              ? saved
+              : prefersDark
+              ? "dark"
+              : "light";
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="page-shell">
+      <header class="site-header" id="site-header"></header>
+      <main id="main-content" class="main-content"></main>
+      <footer class="site-footer" id="site-footer"></footer>
+    </div>
+
+    <div
+      id="toast"
+      class="toast"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+    ></div>
+
+    <noscript>
+      <div class="noscript-notice">
+        This portfolio renders dynamically from <code>data.js</code>. Please
+        enable JavaScript to view the page.
+      </div>
+    </noscript>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
